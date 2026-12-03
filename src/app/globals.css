@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #ffffff;
+  color: #18212b;
+}
+
+body {
+  background-color: #ffffff;
+  color: #18212b;
+  overflow-x: hidden;
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-arabic), var(--font-inter), system-ui, sans-serif;
+}
+
+/* Selective Apple Liquid Glass surfaces (Light theme only) */
+.liquid-glass {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(247, 249, 250, 0.78) 100%
+  );
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 10px 30px -10px rgba(24, 33, 43, 0.08);
+}
+
+.liquid-glass-nav {
+  background-color: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  box-shadow: inset 0 -1px 0 rgba(232, 237, 240, 0.9);
+}
+
+.hero-dot-canvas {
+  background-image: radial-gradient(#dde5eb 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Cursor-responsive surface sheen */
+.cursor-spotlight {
+  position: relative;
+  overflow: hidden;
+}
+
+.cursor-spotlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 220ms ease-out;
+  background: radial-gradient(
+    360px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(141, 216, 192, 0.2),
+    rgba(23, 123, 99, 0.05) 45%,
+    transparent 75%
+  );
+}
+
+.cursor-spotlight:hover::before {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-spotlight::before {
+    display: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
