@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "overview": "Overview",
+    "clients": "Clients",
+    "leads": "Leads & Pipeline",
+    "services": "Services",
+    "packages": "Packages",
+    "subscriptions": "Subscriptions",
+    "finance": "Finance & Invoices",
+    "infrastructure": "Infrastructure",
+    "monitoring": "DB Monitoring & Backups",
+    "operations": "Merchant Operations",
+    "integrations": "Integrations",
+    "support": "Support Desk",
+    "audit": "Audit & Outbox"
+  },
+  "overview": {
+    "title": "Operations Command Center",
+    "subtitle": "Live database metrics across clients, billing, infrastructure, and automation health.",
+    "totalClients": "Total Clients",
+    "activeClients": "Active Clients",
+    "newLeads": "New Leads",
+    "activeProjects": "Active Projects",
+    "activeSubscriptions": "Active Subscriptions",
+    "mrr": "Monthly Recurring Revenue",
+    "oneTimeRevenue": "Verified One-Time Revenue",
+    "outstandingPayments": "Outstanding Invoices",
+    "upcomingRenewals": "Renewals (30d)",
+    "expiringDomains": "Expiring Domains (30d)",
+    "attentionProjects": "Projects Needing Attention",
+    "recentActivity": "Recent Audit Activity",
+    "alerts": "Operational Alerts"
+  },
+  "clients": {
+    "title": "Client Directory",
+    "createClient": "Add New Client",
+    "code": "Client Code",
+    "businessNameEn": "Business Name (EN)",
+    "businessNameAr": "Business Name (AR)",
+    "brandName": "Brand Name",
+    "industry": "Industry",
+    "ownerName": "Owner Name",
+    "tabs": {
+      "overview": "Overview",
+      "projects": "Projects",
+      "services": "Services",
+      "subscriptions": "Subscriptions",
+      "payments": "Payments",
+      "invoices": "Invoices",
+      "domains": "Domains",
+      "hosting": "Hosting",
+      "databases": "Databases",
+      "usage": "Usage & Limits",
+      "integrations": "Integrations",
+      "support": "Support",
+      "activity": "Activity Log"
+    }
+  },
+  "monitoring": {
+    "title": "Database Monitoring & Disaster Recovery",
+    "subtitle": "Real provider telemetry for Neon PostgreSQL + encrypted off-provider backups.",
+    "runTelemetry": "Collect Live Telemetry",
+    "triggerBackup": "Run Encrypted Backup",
+    "verifyRestore": "Verify Backup & Restore",
+    "thresholds": "Usage Warning Thresholds",
+    "noNeonKey": "NEON_API_KEY not configured — provider metrics are accurately marked as awaiting configuration.",
+    "compute": "Compute Usage",
+    "storage": "Database Storage",
+    "connections": "Active Connections",
+    "estimatedCost": "Estimated Monthly Cost",
+    "backupHistory": "Independent Backup Ledger"
+  },
+  "finance": {
+    "title": "Financial Ledger & Payment Verification",
+    "createInvoice": "Issue Invoice",
+    "recordPayment": "Record Payment",
+    "verifyPayment": "Verify Payment",
+    "rejectPayment": "Reject",
+    "createRefund": "Record Refund"
+  },
+  "operations": {
+    "title": "Merchant Store Operations & Intelligence",
+    "catalog": "Catalog & Variants",
+    "compatibility": "Compatibility Rules",
+    "orders": "Order Pipeline",
+    "crm": "Customer CRM",
+    "inventory": "Inventory & Stock Movements",
+    "loyalty": "Auditable Loyalty Ledger"
+  }
+}

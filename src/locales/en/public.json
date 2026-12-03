@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "badge": "Unified Business Technology & Automation",
+    "title": "Sell More. Handle Less.",
+    "subtitle": "el system hub connects your custom-coded storefront, WhatsApp Business automation, customer intelligence, and inventory operations into one calm system—so rising orders never force a larger call center.",
+    "primaryCta": "Get Started",
+    "secondaryCta": "Explore Services",
+    "previewPill": "Interactive System Architecture Preview",
+    "previewDisclaimer": "Simulated operational flow preview. Live merchant figures only appear inside connected client portals."
+  },
+  "problem": {
+    "eyebrow": "The Operational Bottleneck",
+    "title": "Growing Inquiry Volume Shouldn't Break Your Team",
+    "description": "Most merchants lose hours repeating stock answers, confirming orders manually, and stitching disconnected spreadsheets while ad spend rises.",
+    "points": [
+      "Hundreds of daily repetitive DMs asking about price, compatibility, and delivery",
+      "Manual order entry errors between chat, warehouse, and couriers",
+      "Zero structured customer memory—missing repeat purchases and compatible cross-sells"
+    ]
+  },
+  "solution": {
+    "eyebrow": "The el system hub Architecture",
+    "title": "From First Product Click to Automated Repeat Loyalty",
+    "description": "Every module works independently or as one connected operating system built specifically around your catalog and workflow."
+  },
+  "simulator": {
+    "title": "See How One Connected Flow Eliminates Manual Busywork",
+    "subtitle": "Inspect each stage of an automated customer journey inside el system hub.",
+    "tabs": {
+      "storefront": "1. Custom Storefront & Self-Service",
+      "whatsapp": "2. WhatsApp Cloud Automation",
+      "crm": "3. Compatibility-Aware CRM",
+      "inventory": "4. Stock & Loyalty Sync"
+    },
+    "storefrontDetail": "Customer checks real-time variant availability, shipping fees, and FAQ directly on your custom Next.js storefront without messaging support.",
+    "whatsappDetail": "Official Meta WhatsApp Cloud API webhook confirms the order, alerts the preparation team, and dispatches delivery status updates automatically.",
+    "crmDetail": "Structured CRM links the buyer's device history (e.g., iPhone 17 Pro Max -> USB-C accessories only, blocking Lightning) to boost relevant repeat orders.",
+    "inventoryDetail": "Variant stock adjusts atomically inside a database transaction, triggers low-stock merchant alerts, and credits auditable loyalty points."
+  },
+  "servicesSection": {
+    "title": "Modular Capabilities Built Around Your Business",
+    "subtitle": "Subscribe only to what you need today and activate additional automation modules as you scale.",
+    "empty": "Service catalog is configured dynamically in the Admin Console."
+  },
+  "howItWorks": {
+    "title": "How el system hub Connects Your Operations",
+    "steps": [
+      {
+        "title": "1. Architect & Launch Storefront",
+        "desc": "We engineer your custom storefront, domain, SSL, and isolated database infrastructure."
+      },
+      {
+        "title": "2. Connect Official Automation",
+        "desc": "Configure WhatsApp Business Cloud API event triggers, Meta/Google tracking, and payment rails."
+      },
+      {
+        "title": "3. Capture Structured Intelligence",
+        "desc": "Every order enriches customer profiles, compatibility rules, and variant inventory health."
+      },
+      {
+        "title": "4. Scale Without Chaos",
+        "desc": "Monitor usage, billing, deployments, and performance inside your private Client Portal."
+      }
+    ]
+  },
+  "packagesSection": {
+    "title": "Configurable Packages & Custom Quotations",
+    "subtitle": "Transparent billing cycles managed directly in our platform—monthly, annual, one-time builds, or tailored enterprise agreements.",
+    "requestQuote": "Request Custom Consultation",
+    "selectPackage": "Discuss This Package",
+    "includesHosting": "Includes Managed Hosting",
+    "empty": "Packages are being configured. Book a consultation for a tailored quotation."
+  },
+  "portfolioSection": {
+    "title": "Selected Builds & Case Studies",
+    "subtitle": "Real engineered projects managed on el system hub infrastructure.",
+    "empty": "Verified client case studies are published here once approved by each partner.",
+    "viewCaseStudy": "Read Case Study"
+  },
+  "about": {
+    "title": "A Technology Partner Engineered for Operational Calm",
+    "lead": "el system hub bridges bespoke software engineering with practical commercial operations across Egypt and the MENA region.",
+    "body": "Instead of forcing merchants into rigid templates or bloated call centers, we build connected digital systems where storefronts, messaging, CRM, inventory, and cloud infrastructure operate as one reliable unit."
+  },
+  "faqSection": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Clear answers on architecture, WhatsApp compliance, bilingual storefronts, and ownership.",
+    "empty": "No FAQs published yet."
+  },
+  "contact": {
+    "title": "Request a Technical Consultation",
+    "subtitle": "Share your current operations and required services. Every inquiry enters our tracked pipeline immediately.",
+    "businessName": "Business / Brand Name",
+    "contactName": "Your Full Name",
+    "phone": "Phone / WhatsApp Number",
+    "email": "Email Address",
+    "industry": "Business Industry",
+    "requiredServices": "Services of Interest",
+    "estimatedNeed": "Estimated Monthly Orders / Scale",
+    "preferredMethod": "Preferred Contact Method",
+    "methodWhatsapp": "WhatsApp",
+    "methodPhone": "Phone Call",
+    "methodEmail": "Email",
+    "message": "Tell us about your operational goals",
+    "submitButton": "Submit Consultation Request",
+    "successTitle": "Consultation Request Recorded",
+    "successBody": "Your request has been logged into our operations pipeline. Our team will reach out via your preferred channel."
+  },
+  "footer": {
+    "summary": "Unified custom e-commerce, official WhatsApp automation, CRM intelligence, and managed cloud operations.",
+    "rights": "el system hub. All rights reserved.",
+    "columns": {
+      "platform": "Platform",
+      "company": "Company",
+      "access": "Workspaces"
+    }
+  }
+}

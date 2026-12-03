@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "overview": "Overview",
+    "website": "My Website",
+    "services": "My Services",
+    "subscription": "My Subscription",
+    "operations": "Orders & Reports",
+    "integrations": "Integrations",
+    "payments": "Payments & Invoices",
+    "support": "Support",
+    "settings": "Account Settings"
+  },
+  "overview": {
+    "title": "Client Operations Portal",
+    "subtitle": "Private view of your website, active services, subscription limits, and performance.",
+    "activePackage": "Current Package",
+    "serviceStatus": "Service Status",
+    "usageHealth": "Quota Utilization",
+    "openTickets": "Open Support Tickets"
+  },
+  "services": {
+    "title": "Enabled Services & Upgrade Options",
+    "included": "Enabled in Your Plan",
+    "availableUpgrade": "Optional Upgrade",
+    "requestUpgrade": "Request Activation"
+  },
+  "integrations": {
+    "title": "Connected Channels & Business APIs",
+    "subtitle": "Connection statuses reflect actual server-verified credentials only.",
+    "setupGuide": "Configure Credentials"
+  },
+  "settings": {
+    "title": "Account & Security Preferences",
+    "language": "Interface Language",
+    "twoFactor": "Two-Factor Authentication (2FA)"
+  }
+}

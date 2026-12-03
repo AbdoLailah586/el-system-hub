@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "overview": "نظرة عامة",
+    "clients": "العملاء",
+    "leads": "العملاء المحتملون والمبيعات",
+    "services": "إدارة الخدمات",
+    "packages": "إدارة الباقات",
+    "subscriptions": "الاشتراكات",
+    "finance": "المالية والفواتير",
+    "infrastructure": "البنية التحتية",
+    "monitoring": "مراقبة القواعد والنسخ الاحتياطي",
+    "operations": "عمليات المتاجر",
+    "integrations": "التكاملات",
+    "support": "تذاكر الدعم",
+    "audit": "سجل التدقيق والمهام"
+  },
+  "overview": {
+    "title": "مركز التحكم التشغيلي",
+    "subtitle": "مؤشرات مباشرة من قاعدة البيانات للعملاء والفوترة والبنية التحتية والأتمتة.",
+    "totalClients": "إجمالي العملاء",
+    "activeClients": "العملاء النشطون",
+    "newLeads": "الطلبات الجديدة",
+    "activeProjects": "المشاريع النشطة",
+    "activeSubscriptions": "الاشتراكات النشطة",
+    "mrr": "الإيراد الشهري المتكرر (MRR)",
+    "oneTimeRevenue": "إيرادات الدفعة الواحدة المعتمدة",
+    "outstandingPayments": "الفواتير المستحقة",
+    "upcomingRenewals": "تجديدات قادمة (٣٠ يوم)",
+    "expiringDomains": "نطاقات قاربت الانتهاء (٣٠ يوم)",
+    "attentionProjects": "مشاريع تحتاج متابعة",
+    "recentActivity": "أحدث الأنشطة المسجلة",
+    "alerts": "التنبيهات التشغيلية"
+  },
+  "clients": {
+    "title": "دليل العملاء",
+    "createClient": "إضافة عميل جديد",
+    "code": "معرّف العميل",
+    "businessNameEn": "اسم النشاط (EN)",
+    "businessNameAr": "اسم النشاط (AR)",
+    "brandName": "اسم العلامة التجارية",
+    "industry": "المجال",
+    "ownerName": "اسم المالك",
+    "tabs": {
+      "overview": "نظرة عامة",
+      "projects": "المشاريع",
+      "services": "الخدمات",
+      "subscriptions": "الاشتراكات",
+      "payments": "المدفوعات",
+      "invoices": "الفواتير",
+      "domains": "النطاقات",
+      "hosting": "الاستضافة",
+      "databases": "قواعد البيانات",
+      "usage": "الاستهلاك والحدود",
+      "integrations": "التكاملات",
+      "support": "الدعم الفني",
+      "activity": "سجل النشاط"
+    }
+  },
+  "monitoring": {
+    "title": "مراقبة قواعد البيانات والتعافي من الكوارث",
+    "subtitle": "قراءات مزود Neon PostgreSQL الفعلية مع نسخ احتياطية مشفرة ومعزولة.",
+    "runTelemetry": "تحديث قراءات المزود",
+    "triggerBackup": "تشغيل نسخة مشفرة",
+    "verifyRestore": "التحقق من الاستعادة",
+    "thresholds": "مستويات التنبيه الاستباقية",
+    "noNeonKey": "مفتاح NEON_API_KEY غير مهيأ — حالة القياسات موضحة بدقة كبانتظار التهيئة.",
+    "compute": "استهلاك الحوسبة",
+    "storage": "مساحة قاعدة البيانات",
+    "connections": "الاتصالات النشطة",
+    "estimatedCost": "التكلفة الشهرية التقديرية",
+    "backupHistory": "سجل النسخ الاحتياطية المعزولة"
+  },
+  "finance": {
+    "title": "السجل المالي وتوثيق المدفوعات",
+    "createInvoice": "إصدار فاتورة",
+    "recordPayment": "تسجيل دفعة",
+    "verifyPayment": "توثيق واعتماد",
+    "rejectPayment": "رفض",
+    "createRefund": "تسجيل استرداد"
+  },
+  "operations": {
+    "title": "عمليات المتاجر وذكاء الأعمال",
+    "catalog": "المنتجات والمتغيرات",
+    "compatibility": "قواعد التوافق",
+    "orders": "مسار الطلبات",
+    "crm": "ملفات العملاء (CRM)",
+    "inventory": "المخزون والحركات",
+    "loyalty": "سجل نقاط الولاء"
+  }
+}
