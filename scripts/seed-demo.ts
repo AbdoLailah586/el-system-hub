@@ -1,4 +1,6 @@
-import "dotenv/config";
+import dotenv from "dotenv";
+dotenv.config({ path: ".env.local" });
+dotenv.config();
 import { eq } from "drizzle-orm";
 import { withTenantContext } from "@/db";
 import {

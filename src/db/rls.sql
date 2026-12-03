@@ -7,11 +7,13 @@ BEGIN
   IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'el_app_runtime') THEN
     CREATE ROLE el_app_runtime NOLOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT;
   END IF;
+  GRANT USAGE ON SCHEMA public TO el_app_runtime;
+  GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO el_app_runtime;
+  ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO el_app_runtime;
+EXCEPTION
+  WHEN insufficient_privilege OR duplicate_object THEN
+    NULL;
 END $$;
-
-GRANT USAGE ON SCHEMA public TO el_app_runtime;
-GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO el_app_runtime;
-ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO el_app_runtime;
 
 -- Strict client_id-scoped tables
 DO $$
