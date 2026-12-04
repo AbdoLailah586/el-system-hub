@@ -11,11 +11,13 @@ export async function GET() {
     });
   }
   try {
+    const start = Date.now();
     const db = getDb();
     await db.execute(sql`SELECT 1`);
     return jsonOk({
       status: "healthy",
       database: "connected",
+      dbLatencyMs: Date.now() - start,
       timestamp: new Date().toISOString(),
     });
   } catch (err) {

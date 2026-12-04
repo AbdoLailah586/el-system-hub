@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
+import { cache } from "react";
 import { cookies, headers } from "next/headers";
-import { and, eq, gt } from "drizzle-orm";
+import { and, eq, gt, inArray } from "drizzle-orm";
 import { getDb, withTenantContext } from "@/db";
 import {
   clientUsers,
@@ -143,22 +144,22 @@ export async function resolveAuthContextFromToken(
       .innerJoin(roles, eq(userRoles.roleId, roles.id))
       .where(eq(userRoles.userId, sessionRow.userId));
 
-    const permSet = new Set<string>();
-    for (const r of roleRows) {
-      const pRows = await tx
-        .select({ key: permissions.key })
-        .from(rolePermissions)
-        .innerJoin(permissions, eq(rolePermissions.permissionId, permissions.id))
-        .where(eq(rolePermissions.roleId, r.roleId));
-      for (const p of pRows) {
-        permSet.add(p.key);
-      }
-    }
+    const roleIds = roleRows.map((r) => r.roleId);
+    const [permRows, membershipRows] = await Promise.all([
+      roleIds.length > 0
+        ? tx
+            .select({ key: permissions.key })
+            .from(rolePermissions)
+            .innerJoin(permissions, eq(rolePermissions.permissionId, permissions.id))
+            .where(inArray(rolePermissions.roleId, roleIds))
+        : Promise.resolve([]),
+      tx
+        .select({ clientId: clientUsers.clientId })
+        .from(clientUsers)
+        .where(eq(clientUsers.userId, sessionRow.userId)),
+    ]);
 
-    const membershipRows = await tx
-      .select({ clientId: clientUsers.clientId })
-      .from(clientUsers)
-      .where(eq(clientUsers.userId, sessionRow.userId));
+    const permSet = new Set(permRows.map((p) => p.key));
 
     const clientIds = membershipRows.map((m) => m.clientId);
     const activeClientId =
@@ -183,11 +184,12 @@ export async function resolveAuthContextFromToken(
   });
 }
 
-export async function getCurrentAuthContext(): Promise<AuthenticatedContext | null> {
+export const getCurrentAuthContext = cache(async (): Promise<AuthenticatedContext | null> => {
   const store = await cookies();
   const token = store.get(SESSION_COOKIE_NAME)?.value;
+  if (!token) return null;
   return resolveAuthContextFromToken(token);
-}
+});
 
 export class AuthError extends Error {
   status: number;

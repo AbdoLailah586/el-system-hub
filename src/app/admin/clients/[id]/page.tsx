@@ -86,25 +86,51 @@ export default async function AdminClient360Page({
       ticketRows,
       auditRows,
     ] = await Promise.all([
-      tx.select().from(projects).where(eq(projects.clientId, id)),
-      tx.select().from(subscriptions).where(eq(subscriptions.clientId, id)),
-      tx.select().from(subscriptionItems).where(eq(subscriptionItems.clientId, id)),
-      tx.select().from(services),
-      tx.select().from(payments).where(eq(payments.clientId, id)).orderBy(desc(payments.createdAt)),
-      tx.select().from(invoices).where(eq(invoices.clientId, id)).orderBy(desc(invoices.issuedAt)),
-      tx.select().from(domains).where(eq(domains.clientId, id)),
-      tx.select().from(hostingResources).where(eq(hostingResources.clientId, id)),
-      tx.select().from(databaseResources).where(eq(databaseResources.clientId, id)),
-      tx.select().from(usageLimits).where(eq(usageLimits.clientId, id)),
-      tx.select().from(usageRecords).where(eq(usageRecords.clientId, id)),
-      tx.select().from(integrations).where(eq(integrations.clientId, id)),
-      tx.select().from(supportTickets).where(eq(supportTickets.clientId, id)),
-      tx
-        .select()
-        .from(auditLogs)
-        .where(eq(auditLogs.clientId, id))
-        .orderBy(desc(auditLogs.createdAt))
-        .limit(30),
+      activeTab === "overview" || activeTab === "projects"
+        ? tx.select().from(projects).where(eq(projects.clientId, id))
+        : Promise.resolve([]),
+      activeTab === "overview" || activeTab === "subscriptions"
+        ? tx.select().from(subscriptions).where(eq(subscriptions.clientId, id))
+        : Promise.resolve([]),
+      activeTab === "services"
+        ? tx.select().from(subscriptionItems).where(eq(subscriptionItems.clientId, id))
+        : Promise.resolve([]),
+      activeTab === "services" ? tx.select().from(services) : Promise.resolve([]),
+      activeTab === "payments"
+        ? tx.select().from(payments).where(eq(payments.clientId, id)).orderBy(desc(payments.createdAt))
+        : Promise.resolve([]),
+      activeTab === "invoices"
+        ? tx.select().from(invoices).where(eq(invoices.clientId, id)).orderBy(desc(invoices.issuedAt))
+        : Promise.resolve([]),
+      activeTab === "overview" || activeTab === "domains"
+        ? tx.select().from(domains).where(eq(domains.clientId, id))
+        : Promise.resolve([]),
+      activeTab === "hosting"
+        ? tx.select().from(hostingResources).where(eq(hostingResources.clientId, id))
+        : Promise.resolve([]),
+      activeTab === "overview" || activeTab === "databases"
+        ? tx.select().from(databaseResources).where(eq(databaseResources.clientId, id))
+        : Promise.resolve([]),
+      activeTab === "usage"
+        ? tx.select().from(usageLimits).where(eq(usageLimits.clientId, id))
+        : Promise.resolve([]),
+      activeTab === "usage"
+        ? tx.select().from(usageRecords).where(eq(usageRecords.clientId, id))
+        : Promise.resolve([]),
+      activeTab === "integrations"
+        ? tx.select().from(integrations).where(eq(integrations.clientId, id))
+        : Promise.resolve([]),
+      activeTab === "support"
+        ? tx.select().from(supportTickets).where(eq(supportTickets.clientId, id))
+        : Promise.resolve([]),
+      activeTab === "activity"
+        ? tx
+            .select()
+            .from(auditLogs)
+            .where(eq(auditLogs.clientId, id))
+            .orderBy(desc(auditLogs.createdAt))
+            .limit(30)
+        : Promise.resolve([]),
     ]);
 
     return {

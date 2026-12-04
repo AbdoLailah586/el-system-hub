@@ -1,3 +1,4 @@
+import { revalidateTag } from "next/cache";
 import { desc } from "drizzle-orm";
 import { z } from "zod";
 import { withTenantContext } from "@/db";
@@ -136,6 +137,7 @@ export async function POST(req: Request) {
         resourceType: "project",
         resourceId: created.id,
       });
+      revalidateTag("public-catalog");
       return jsonOk({ project: created }, 201);
     }
 

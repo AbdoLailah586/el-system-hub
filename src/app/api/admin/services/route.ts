@@ -1,3 +1,4 @@
+import { revalidateTag } from "next/cache";
 import { asc, eq } from "drizzle-orm";
 import { z } from "zod";
 import { withTenantContext } from "@/db";
@@ -49,6 +50,7 @@ export async function POST(req: Request) {
       metadata: { slug: created.slug },
     });
 
+    revalidateTag("public-catalog");
     return jsonOk({ service: created }, 201);
   } catch (err) {
     return handleApiError(err);
@@ -84,6 +86,7 @@ export async function PATCH(req: Request) {
       resourceId: body.id,
     });
 
+    revalidateTag("public-catalog");
     return jsonOk({ service: updated });
   } catch (err) {
     return handleApiError(err);

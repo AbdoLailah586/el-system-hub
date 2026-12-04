@@ -27,9 +27,10 @@ function createPool(): Pool {
   }
   return new Pool({
     connectionString,
-    max: 10,
-    idleTimeoutMillis: 20_000,
+    max: 5,
+    idleTimeoutMillis: 15_000,
     connectionTimeoutMillis: 10_000,
+    allowExitOnIdle: true,
     ssl: connectionString.includes("localhost") ? undefined : { rejectUnauthorized: true },
   });
 }
@@ -67,8 +68,9 @@ export async function withTenantContext<T>(
     if (options.enforceRuntimeRole) {
       await tx.execute(sql.raw("SET LOCAL ROLE el_app_runtime"));
     }
-    await tx.execute(sql`SELECT set_config('app.bypass_rls', ${bypass}, true)`);
-    await tx.execute(sql`SELECT set_config('app.current_client_id', ${clientIdVal}, true)`);
+    await tx.execute(
+      sql`SELECT set_config('app.bypass_rls', ${bypass}, true), set_config('app.current_client_id', ${clientIdVal}, true)`
+    );
 
     return fn(tx as unknown as AppDatabase);
   });

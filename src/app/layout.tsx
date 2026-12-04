@@ -24,6 +24,8 @@ const sourceMono = Source_Code_Pro({
   display: "swap",
 });
 
+export const preferredRegion = "fra1";
+
 export const metadata: Metadata = {
   title: {
     default: "el system hub — Sell More. Handle Less.",
